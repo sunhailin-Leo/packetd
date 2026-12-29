@@ -1,0 +1,16 @@
+docs/testing.md
+  h_debef999cbeb7b 32
+tests/integration/live_test.go
+  h_debef999cbeb7b 13,186-192,194-201,204,219-231,234,240,249-287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "523b971a0d11cb305fa66bb98810a79976fb24bf",
+  "prompts": {},
+  "humans": {
+    "h_debef999cbeb7b": {
+      "author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
