@@ -1,0 +1,59 @@
+protocol/pbolt/bolt.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 27-28,32,48
+processor/roundtripstotraces/rpc.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 1-90
+cmd/static/packetd.reference.yaml
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 138-142,205-209
+  s_9d3929b39a84a0::t_bdaaa2e5989f81 210
+protocol/pgrpc/grpc.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 26,46,52,60,63,69,74-85
+  s_9d3929b39a84a0::t_e6c0c600ce458e 86
+processor/roundtripstometrics/rpc.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 1-125
+protocol/internal/rpcstats/stats.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 1-33
+protocol/pbolt/decoder_test.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 155,159,280-291
+  s_9d3929b39a84a0::t_b1282c44cd26ea 292-293
+protocol/phttp2/decoder.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 28,72,161,191,213-217,229-234,236-240,243
+protocol/ptriple/triple_test.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 26,102-107,133,164-171
+controller/config.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 43-44,59-62
+processor/roundtripstometrics/config.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 29-30
+protocol/ptriple/triple.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 31-41,46,87
+protocol/pbolt/matcher.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 20-21,80,85
+protocol/pbolt/header.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 34-35,39,43,51-52,70
+processor/roundtripstometrics/rpc_test.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 1-144
+protocol/pbolt/decoder.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 24,38-45,82,143,232,239,247,249,252
+processor/internal/rpc/call.go
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 1-64
+docs/rpc-agent.yaml
+  s_9d3929b39a84a0::t_3f2f42b7b09b43 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "bf9bedf28902ebcc0296bd2e018d0f002bf049bd",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3f2f42b7b09b43": 8
+  }
+}
