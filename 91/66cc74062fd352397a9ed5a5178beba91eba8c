@@ -1,0 +1,42 @@
+protocol/pbolt/matcher.go
+  s_9d3929b39a84a0::t_912b50895fd880 1-86
+protocol/pbolt/decoder.go
+  s_9d3929b39a84a0::t_912b50895fd880 1-114,119-120,122-124,126-140,142-178,180-248
+  s_9d3929b39a84a0::t_6f991478e714d0 115-118,121,125,141,179
+controller/register.go
+  s_9d3929b39a84a0::t_912b50895fd880 23
+cmd/static/packetd.reference.yaml
+  s_9d3929b39a84a0::t_912b50895fd880 66-68
+protocol/pbolt/bolt.go
+  s_9d3929b39a84a0::t_912b50895fd880 1-68
+common/socket/socket.go
+  s_9d3929b39a84a0::t_912b50895fd880 204,219
+protocol/pbolt/header.go
+  s_9d3929b39a84a0::t_912b50895fd880 1-69
+README.md
+  s_9d3929b39a84a0::t_912b50895fd880 125
+  s_9d3929b39a84a0::t_fe52e300b05526 136-152
+protocol/pbolt/decoder_test.go
+  s_9d3929b39a84a0::t_555b94c17a504e 1-279
+protocol/pbolt/testdata/loopback.py
+  s_9d3929b39a84a0::t_0ebf3fb7619b92 1-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "9166cc74062fd352397a9ed5a5178beba91eba8c",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_912b50895fd880": 3
+  }
+}
