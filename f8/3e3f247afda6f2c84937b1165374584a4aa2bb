@@ -1,0 +1,41 @@
+protocol/ptriple/triple.go
+  s_9d3929b39a84a0::t_1ec87f7441717b 1-139
+README.md
+  s_9d3929b39a84a0::t_1ec87f7441717b 135-156
+common/socket/socket.go
+  s_9d3929b39a84a0::t_1ec87f7441717b 210,226
+protocol/phttp2/decoder_test.go
+  s_9d3929b39a84a0::t_1ec87f7441717b 64-70,73-79,107-113,116-122,147-153,172-178,217-223,226-232,235-241,265-271,297-303,324-330
+protocol/phttp2/stream.go
+  s_9d3929b39a84a0::t_1ec87f7441717b 139-143,217,230,249-258,469-475,478-482,487-489
+protocol/ptriple/triple_test.go
+  s_9d3929b39a84a0::t_1ec87f7441717b 1-158
+cmd/static/packetd.reference.yaml
+  s_9d3929b39a84a0::t_1ec87f7441717b 66
+  s_9d3929b39a84a0::t_1343b472f0c54d 67-68
+controller/register.go
+  s_9d3929b39a84a0::t_1ec87f7441717b 33
+protocol/pgrpc/grpc.go
+  s_9d3929b39a84a0::t_1ec87f7441717b 45-51,64,115-116,131-135
+protocol/phttp2/http2.go
+  s_9d3929b39a84a0::t_1ec87f7441717b 66,82-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f83e3f247afda6f2c84937b1165374584a4aa2bb",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1ec87f7441717b": 13
+  }
+}
