@@ -1,0 +1,18 @@
+protocol/pdns/decoder.go
+  h_debef999cbeb7b 219-220,261-263,358-361,411,414-416,451,454-456,490,493-495
+protocol/pdns/decoder_test.go
+  h_debef999cbeb7b 552-572
+tests/quality/testdata/fuzz/FuzzDNS/1a4ee89958a881c8
+  h_debef999cbeb7b 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "096507528386f13d550370bc9af737b5c0cbd1fb",
+  "prompts": {},
+  "humans": {
+    "h_debef999cbeb7b": {
+      "author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
