@@ -1,0 +1,37 @@
+README.md
+  s_9d3929b39a84a0::t_ade77c928fead3 125,166-182
+cmd/static/packetd.reference.yaml
+  s_9d3929b39a84a0::t_fbce27e29866a7 69-71
+common/socket/socket.go
+  s_9d3929b39a84a0::t_d388b4926cf5e7 204,220
+controller/register.go
+  s_9d3929b39a84a0::t_c2c34d67b40861 23
+protocol/pbolt/bolt.go
+  s_9d3929b39a84a0::t_1551c72337df6b 1-68
+protocol/pbolt/decoder.go
+  s_9d3929b39a84a0::t_4f2fa7537907d5 1-248
+protocol/pbolt/decoder_test.go
+  s_9d3929b39a84a0::t_9154e0b3669166 1-279
+protocol/pbolt/header.go
+  s_9d3929b39a84a0::t_6d7ba75d618538 1-69
+protocol/pbolt/matcher.go
+  s_9d3929b39a84a0::t_e77789aee38496 1-86
+protocol/pbolt/testdata/loopback.py
+  s_9d3929b39a84a0::t_866a75555449d7 1-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d6020e45ba73311a01b7916904fd50cc4b41741a",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
