@@ -1,0 +1,21 @@
+.github/workflows/benchmark.yaml
+  s_9d3929b39a84a0::t_adb86cd5031732 1-50
+.github/workflows/robustness.yaml
+  s_9d3929b39a84a0::t_d0b0be9c8b96e7 1-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "53d3b8f7cbed578459e2f8a1366474344b09a926",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
