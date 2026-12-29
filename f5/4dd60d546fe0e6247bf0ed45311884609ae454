@@ -1,0 +1,16 @@
+sniffer/libpcap/pcap_linux.go
+  h_debef999cbeb7b 22,53-54,75-84,202-203,215-216,278-280,311-315
+sniffer/libpcap/pcap_other.go
+  h_debef999cbeb7b 24,52-53,61-70,167-168,179-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f54dd60d546fe0e6247bf0ed45311884609ae454",
+  "prompts": {},
+  "humans": {
+    "h_debef999cbeb7b": {
+      "author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
