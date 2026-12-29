@@ -1,0 +1,46 @@
+docs/design.md
+  s_9d3929b39a84a0::t_e1e31891770939 17-18
+docs/protocols/bolt.md
+  s_9d3929b39a84a0::t_e1e31891770939 1-53
+docs/quickstart.md
+  s_9d3929b39a84a0::t_e1e31891770939 154,157-181
+  s_9d3929b39a84a0::t_390fc14b9ef475 182
+docs/protocols/triple.md
+  s_9d3929b39a84a0::t_e1e31891770939 1-55
+docs/performance.md
+  s_9d3929b39a84a0::t_e1e31891770939 185-203
+docs/protocols/README.md
+  s_9d3929b39a84a0::t_e1e31891770939 1-58
+docs/roundtrips/bolt.json
+  s_9d3929b39a84a0::t_e1e31891770939 1-27
+docs/roundtrips/grpc.json
+  s_9d3929b39a84a0::t_e1e31891770939 2,40-42,45
+docs/roundtrips/triple.json
+  s_9d3929b39a84a0::t_e1e31891770939 1-29
+docs/observability.md
+  s_9d3929b39a84a0::t_e1e31891770939 50-52,98-114,237-238,248-256
+  s_9d3929b39a84a0::t_bf3fef896b0f60 257
+docs/rpc.md
+  s_9d3929b39a84a0::t_e1e31891770939 11-12
+README.md
+  s_9d3929b39a84a0::t_e1e31891770939 125,135,223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "58b9db2e052aab8cdec1daf0f79555b09ad34c9c",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e1e31891770939": 11
+  }
+}
