@@ -1,0 +1,23 @@
+Makefile
+  s_9d3929b39a84a0::t_ecad2c88dc2688 5,45,52-89
+tests/links.py
+  s_9d3929b39a84a0::t_bade1d23d1117c 1-18
+tests/quality/quality_test.go
+  s_9d3929b39a84a0::t_b9d65fc1699f1f 1-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8c8323e1a6aaedd10113d7e39091f24b1cec731c",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
