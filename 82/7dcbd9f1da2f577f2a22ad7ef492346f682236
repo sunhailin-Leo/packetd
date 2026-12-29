@@ -1,0 +1,21 @@
+exporter/sinker/roundtrips/sinker.go
+  s_9d3929b39a84a0::t_5d915f85284d9e 75-77
+exporter/sinker/roundtrips/sinker_test.go
+  s_9d3929b39a84a0::t_b90bf1c9fe853b 1-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "827dcbd9f1da2f577f2a22ad7ef492346f682236",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
