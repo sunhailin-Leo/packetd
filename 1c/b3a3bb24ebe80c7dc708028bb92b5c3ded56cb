@@ -1,0 +1,41 @@
+README.md
+  s_a379fa48e94d6b::t_de026549a2f3ba 135-142
+cmd/static/packetd.reference.yaml
+  s_a379fa48e94d6b::t_4632d0720de19c 203-204
+processor/roundtripstometrics/grpc.go
+  s_a379fa48e94d6b::t_a09f302546ff01 47-48
+processor/roundtripstotraces/grpc.go
+  s_a379fa48e94d6b::t_2788366a4a275f 17,62-70
+protocol/pgrpc/grpc.go
+  s_a379fa48e94d6b::t_b8d28a3904af7b 17,19,45-49,63,99-108,112-132,134,140
+protocol/pgrpc/grpc_test.go
+  s_a379fa48e94d6b::t_6a885f40a80743 1-73
+protocol/phttp2/decoder.go
+  s_a379fa48e94d6b::t_84240d0e155730 37-38,41,79,85,138-141,144,149-156,159,184-191,194-195,198-213,226-228,273,282
+protocol/phttp2/headerfield.go
+  s_a379fa48e94d6b::t_3dd06d3da74316 128,131-133,136
+protocol/phttp2/http2.go
+  s_a379fa48e94d6b::t_eeb59c37d27c06 86
+protocol/phttp2/stream.go
+  s_a379fa48e94d6b::t_57332fddb69b19 18,111-112,134-135,211-212,250,341,401-403,405-406,408-409,411-414,417-437,440-441,443-445,480
+protocol/phttp2/stream_test.go
+  s_a379fa48e94d6b::t_5b20f7b1420c7a 141,169,476
+protocol/phttp2/trailer_test.go
+  s_a379fa48e94d6b::t_6f9a7e5dce6264 1-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1cb3a3bb24ebe80c7dc708028bb92b5c3ded56cb",
+  "prompts": {},
+  "sessions": {
+    "s_a379fa48e94d6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b8bc-a89a-7b33-9c46-0663d4f6cfdf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
