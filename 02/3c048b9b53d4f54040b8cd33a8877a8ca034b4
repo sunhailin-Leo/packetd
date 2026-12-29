@@ -1,0 +1,27 @@
+.github/actionlint.yaml
+  s_9d3929b39a84a0::t_8d55f8c0134ddd 1-2
+.github/actions/setup/action.yaml
+  s_9d3929b39a84a0::t_56106ab2e702fb 1-15
+.github/workflows/ci.yaml
+  s_9d3929b39a84a0::t_2da634d22914ad 3-5,7-14,19,21,23-28,30-44,47,49,51-57,59-61
+.github/workflows/integration.yaml
+  s_9d3929b39a84a0::t_4a170fd1f8d50a 1-43
+.github/workflows/security.yaml
+  s_9d3929b39a84a0::t_d1698eb8ccdaf5 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "023c048b9b53d4f54040b8cd33a8877a8ca034b4",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
