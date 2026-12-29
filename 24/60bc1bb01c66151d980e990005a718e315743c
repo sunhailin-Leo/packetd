@@ -1,0 +1,27 @@
+go.sum
+  s_9d3929b39a84a0::t_24d17aef92e91b 118-121
+tests/integration/golden.json
+  s_9d3929b39a84a0::t_957864cca84bb8 1-7
+tests/integration/live_test.go
+  s_9d3929b39a84a0::t_d529f987470783 1-236
+tests/integration/replay_test.go
+  s_9d3929b39a84a0::t_b20ebe0e5f3d96 1-111
+tests/integration/traffic_test.go
+  s_9d3929b39a84a0::t_47185ab555af16 1-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "2460bc1bb01c66151d980e990005a718e315743c",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
