@@ -1,0 +1,80 @@
+internal/metricstorage/historgram.go
+  s_9d3929b39a84a0::t_bd83c0722b0c8e 97-105,111,116,134,139
+  s_9d3929b39a84a0::t_e821bb097cd5d7 41,47-51,55-56,112-113,135-136
+examples/otel-collector/collector.yaml
+  s_9d3929b39a84a0::t_d5d837ee33d671 1-41
+Makefile
+  s_9d3929b39a84a0::t_40b1799d4fdde3 61,85-87,94-100
+  s_9d3929b39a84a0::t_3b4e1515ad1e9a 101
+.github/workflows/ci.yaml
+  s_9d3929b39a84a0::t_40b1799d4fdde3 28-29
+examples/observability/grafana/packetd-grpc.json
+  s_9d3929b39a84a0::t_0bcc10c4f8c3ae 1-345
+examples/observability/prometheus/grpc-rules-test.yaml
+  s_9d3929b39a84a0::t_6f5ff75dc92cf1 1-98
+exporter/trace_benchmark_test.go
+  s_9d3929b39a84a0::t_40b1799d4fdde3 1-61
+internal/metricstorage/scrape_test.go
+  s_9d3929b39a84a0::t_bd83c0722b0c8e 1-87
+processor/roundtripstometrics/grpc_benchmark_test.go
+  s_9d3929b39a84a0::t_bd83c0722b0c8e 1-85,96-99,105-154,160-171
+  s_9d3929b39a84a0::t_40b1799d4fdde3 86-95,100-104,155-159
+.github/workflows/benchmark.yaml
+  s_9d3929b39a84a0::t_40b1799d4fdde3 52-79
+tests/install-ci-tool.sh
+  s_9d3929b39a84a0::t_40b1799d4fdde3 10-14
+examples/otel-collector/compose.yaml
+  s_9d3929b39a84a0::t_d5d837ee33d671 1-26
+internal/metricstorage/vmhistogram.go
+  s_9d3929b39a84a0::t_bd83c0722b0c8e 118,120,123,222,224,228
+examples/otel-collector/backend.yaml
+  s_9d3929b39a84a0::t_d5d837ee33d671 1-15
+examples/observability/prometheus/grpc-rules.yaml
+  s_9d3929b39a84a0::t_6f5ff75dc92cf1 1-48
+tests/integration/live_test.go
+  s_9d3929b39a84a0::t_40b1799d4fdde3 98-99
+tests/dashboard.py
+  s_9d3929b39a84a0::t_0bcc10c4f8c3ae 1-22
+docs/testing.md
+  s_9d3929b39a84a0::t_0bd85fdf810c16 17-19,90-96
+  s_9d3929b39a84a0::t_8de57abe11c323 97
+docs/observability.md
+  s_9d3929b39a84a0::t_0bd85fdf810c16 111,118-123
+  s_9d3929b39a84a0::t_315683190c2238 124,210
+.github/workflows/integration.yaml
+  s_9d3929b39a84a0::t_7f0efea4862ecd 53-73
+examples/otel-collector/README.md
+  s_9d3929b39a84a0::t_b80aa3990a4df7 1-20
+internal/metricstorage/set.go
+  s_9d3929b39a84a0::t_cbf348eff5f849 18,23,267-268,270-277,279-282,284-291,293-305,307
+tests/integration/collector_test.go
+  s_9d3929b39a84a0::t_1ba522549ca3f4 1-264
+tests/integration/pressure_test.go
+  s_9d3929b39a84a0::t_2db0670e0db7fb 26,82,91,112,139
+tests/integration/replay_test.go
+  s_9d3929b39a84a0::t_5f9068dcc81cf1 22-27,46-64,72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "15e57d7a2661e645f13fe49b8c02eabe42c5a842",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0bcc10c4f8c3ae": 35,
+    "t_0bd85fdf810c16": 35,
+    "t_40b1799d4fdde3": 35,
+    "t_6f5ff75dc92cf1": 35,
+    "t_bd83c0722b0c8e": 35,
+    "t_d5d837ee33d671": 35
+  }
+}
