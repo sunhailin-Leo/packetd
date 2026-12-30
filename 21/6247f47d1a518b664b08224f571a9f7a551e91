@@ -1,0 +1,21 @@
+docs/testing.md
+  s_9d3929b39a84a0::t_63504f62efb649 38-39,65
+tests/integration/live_test.go
+  s_9d3929b39a84a0::t_adef0c23a7c95c 16,20,88-106,118-129,172,193,197,202-203,216,228,241,295-307,314,328,338,360-361,375-376,384,387,389
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "216247f47d1a518b664b08224f571a9f7a551e91",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
