@@ -1,0 +1,42 @@
+go.mod
+  s_9d3929b39a84a0::t_52678c8651e70d 3-5,15,20-21,27,30-32,37,39,41,46,48-50,52,55,58,60-63
+  s_9d3929b39a84a0::t_3b50132367a73e 9,24,28,44,53-54,56,59
+.github/go-version
+  s_9d3929b39a84a0::t_52678c8651e70d 1
+.github/workflows/compatibility.yaml
+  s_9d3929b39a84a0::t_02553c6bd548b6 34-39
+docs/testing.md
+  s_9d3929b39a84a0::t_02553c6bd548b6 3-5
+.github/workflows/ci.yaml
+  s_9d3929b39a84a0::t_02553c6bd548b6 63
+Dockerfile
+  s_9d3929b39a84a0::t_02553c6bd548b6 1
+go.sum
+  s_9d3929b39a84a0::t_5188cd836b8dd0 1-2,12-13,18-19,35-36,39-40,46-47,54-55,70-71,80-89,98-99,103-104,107-110,121-146,153-158,168-169,176-177,180-181,190-197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "21cb127d42bc32939f7fbfb02e3838e8ee2aec55",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02553c6bd548b6": 32,
+    "t_3434bb679929a9": 32,
+    "t_39e83b47420dfb": 32,
+    "t_3b50132367a73e": 32,
+    "t_52678c8651e70d": 32,
+    "t_6ede5cca758245": 32,
+    "t_e941ba56038369": 32,
+    "t_fdbc8fedc5f45f": 29
+  }
+}
