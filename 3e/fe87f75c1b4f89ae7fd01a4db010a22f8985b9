@@ -1,0 +1,31 @@
+tests/advisories-test.sh
+  s_9d3929b39a84a0::t_2d7e85efb2dfe9 2,6-13,16-25,27-28,30,32,34-67
+tests/advisories.sh
+  s_9d3929b39a84a0::t_4cd3aa0bd31485 2,12-23,31,34-35,38-39,43-45,49,52,54,56-57,60
+  s_9d3929b39a84a0::t_9f7b67bf42d109 32-33
+docs/testing.md
+  s_9d3929b39a84a0::t_9f7b67bf42d109 101,106-108
+.github/workflows/security.yaml
+  s_9d3929b39a84a0::t_4cd3aa0bd31485 29,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "3efe87f75c1b4f89ae7fd01a4db010a22f8985b9",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2d7e85efb2dfe9": 32,
+    "t_4cd3aa0bd31485": 32,
+    "t_9f7b67bf42d109": 32
+  }
+}
