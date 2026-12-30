@@ -1,0 +1,46 @@
+tests/quality/http2_benchmark_test.go
+  s_9d3929b39a84a0::t_0953f601d41ab3 1-148,152-156
+  s_9d3929b39a84a0::t_b985f345fa7080 149-151
+tests/benchcheck/main.go
+  s_9d3929b39a84a0::t_94b7eac7b1db93 1-114
+docs/performance.md
+  s_9d3929b39a84a0::t_65c650f1686348 7-9,268
+tests/quality/decoder_benchmark_test.go
+  s_9d3929b39a84a0::t_88d5523f2afd50 27,29,35-36
+  s_9d3929b39a84a0::t_fff25092274621 1-26,28,30-34,37-62,89-103,107-112
+  s_9d3929b39a84a0::t_b985f345fa7080 63-88,104-106
+Makefile
+  s_9d3929b39a84a0::t_2fd9dfbeb52728 63
+  s_9d3929b39a84a0::t_0e61123a56897e 55-57,79-82
+tests/quality/roundtrip_benchmark_test.go
+  s_9d3929b39a84a0::t_afc8440b0cddf7 1-125
+docs/testing.md
+  s_9d3929b39a84a0::t_2fd9dfbeb52728 13,15-16,36-41,46-60,66,76
+  s_9d3929b39a84a0::t_65c650f1686348 42-45
+tests/benchmark.sh
+  s_9d3929b39a84a0::t_91885e73df9278 1-67
+.github/workflows/benchmark.yaml
+  s_9d3929b39a84a0::t_45141f19a30f48 30-34,37-45,47,50-51
+tests/benchcheck/main_test.go
+  s_9d3929b39a84a0::t_8eb2e376ad1e2a 1-11,14,16-19,24-25,28-46
+  s_9d3929b39a84a0::t_94b7eac7b1db93 12-13,15,20-23,26-27
+tests/quality/fragments_test.go
+  s_9d3929b39a84a0::t_97b60757589fb1 37-40
+  s_9d3929b39a84a0::t_c7d8c184e5572a 1-36,41-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1b3887cf46a9212ad4b0090902de49c90fafe1b2",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
