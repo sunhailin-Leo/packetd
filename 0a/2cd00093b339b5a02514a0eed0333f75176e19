@@ -1,0 +1,40 @@
+.github/govulncheck-baseline.ids
+  s_9d3929b39a84a0::t_2768bc275fa377 1-47
+tests/benchmark.sh
+  s_9d3929b39a84a0::t_1e9101f97f74aa 12
+Makefile
+  s_9d3929b39a84a0::t_0fe8b789ada616 94-99
+tests/advisories-test.sh
+  s_9d3929b39a84a0::t_e7811f80d29349 1-23
+tests/ci-base-test.sh
+  s_9d3929b39a84a0::t_8fc0574031cf32 1-61
+tests/advisories.sh
+  s_9d3929b39a84a0::t_6cedfafb3b2666 1-47
+.github/workflows/benchmark.yaml
+  s_9d3929b39a84a0::t_1e9101f97f74aa 30,33
+.github/workflows/security.yaml
+  s_9d3929b39a84a0::t_1e9101f97f74aa 29,31-32,36,41-42
+.github/workflows/ci.yaml
+  s_9d3929b39a84a0::t_1e9101f97f74aa 27,58-59,61-62,64-65
+tests/ci-base.sh
+  s_9d3929b39a84a0::t_e8e8f948198ce4 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "0a2cd00093b339b5a02514a0eed0333f75176e19",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0fe8b789ada616": 29
+  }
+}
