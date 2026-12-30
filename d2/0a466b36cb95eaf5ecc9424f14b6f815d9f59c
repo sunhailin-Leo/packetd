@@ -1,0 +1,69 @@
+exporter/exporter.go
+  s_9d3929b39a84a0::t_b0f137cb2977d6 35-41,147-148,150-151,153-168,170-177
+  s_9d3929b39a84a0::t_a059d6f8f4acd8 169,241-243
+exporter/config.go
+  s_9d3929b39a84a0::t_85581fa45e2e35 116,163
+  s_9d3929b39a84a0::t_3d36a31a60bcdc 102-113,117-150
+controller/metrics.go
+  s_9d3929b39a84a0::t_b0f137cb2977d6 62-65,67
+  s_9d3929b39a84a0::t_f3585957b83096 59-61,66
+exporter/sinker/roundtrips/queue.go
+  s_9d3929b39a84a0::t_3d36a31a60bcdc 1-112,114-167
+  s_9d3929b39a84a0::t_791c85b538f80d 113
+internal/pubsub/pubsub.go
+  s_9d3929b39a84a0::t_b0f137cb2977d6 37,141
+  s_9d3929b39a84a0::t_f6e004febc685f 48,87-89,91,95,97,102-103,127-129,133-135,146-148,150
+exporter/sinker/roundtrips/sinker.go
+  s_9d3929b39a84a0::t_b0f137cb2977d6 17,20-22,32-34,37-41,45-47,49-50,52-53,56-63,66-67,77-78,80-107,111-114,116-121
+controller/server.go
+  s_9d3929b39a84a0::t_b0f137cb2977d6 97-101
+exporter/sinker/roundtrips/queue_test.go
+  s_9d3929b39a84a0::t_2315c64c27d576 1-231
+exporter/sinker/roundtrips/metrics.go
+  s_9d3929b39a84a0::t_3d36a31a60bcdc 1-80
+controller/controller.go
+  s_9d3929b39a84a0::t_b0f137cb2977d6 377-382,388-391,393-408,410
+  s_9d3929b39a84a0::t_97e036515f2d8c 140,169,304-306
+docs/observability.md
+  s_9d3929b39a84a0::t_3244af8c2254f6 59-87
+cmd/static/packetd.reference.yaml
+  s_9d3929b39a84a0::t_37ecfb70149b8a 109-113,355-365
+cmd/watch.go
+  s_9d3929b39a84a0::t_5f542e2be7e237 30,35-41,80-83,116-124,143-149,197-205
+cmd/watch_test.go
+  s_9d3929b39a84a0::t_2d29dae0145404 1-45
+controller/config.go
+  s_9d3929b39a84a0::t_c7c0ceb165ac5c 16-21,24-26,43-58
+controller/local_output_test.go
+  s_9d3929b39a84a0::t_06fb4109f41598 1-91
+controller/queue_config_test.go
+  s_9d3929b39a84a0::t_9226dcf7974b72 1-47
+controller/shutdown_test.go
+  s_9d3929b39a84a0::t_a9bc7896a603ea 43-48,79-83
+internal/pubsub/pubsub_test.go
+  s_9d3929b39a84a0::t_6edb2436081a6a 23,60-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d20a466b36cb95eaf5ecc9424f14b6f815d9f59c",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2315c64c27d576": 38,
+    "t_3244af8c2254f6": 38,
+    "t_3d36a31a60bcdc": 38,
+    "t_85581fa45e2e35": 38,
+    "t_b0f137cb2977d6": 38,
+    "t_f6e004febc685f": 38
+  }
+}
