@@ -1,0 +1,37 @@
+Dockerfile
+  s_9d3929b39a84a0::t_46ced9fe5f14fa 1,7-11,13
+.github/workflows/compatibility.yaml
+  s_9d3929b39a84a0::t_46ced9fe5f14fa 30-33,42-43
+.github/go-version
+  s_9d3929b39a84a0::t_46ced9fe5f14fa 1
+Makefile
+  s_9d3929b39a84a0::t_46ced9fe5f14fa 7,17,50-55
+.github/actions/setup/action.yaml
+  s_9d3929b39a84a0::t_46ced9fe5f14fa 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "2424d66acc83e3e732193910d1e03ccb67d07d76",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1e9101f97f74aa": 29,
+    "t_2768bc275fa377": 29,
+    "t_46ced9fe5f14fa": 29,
+    "t_6cedfafb3b2666": 29,
+    "t_8fc0574031cf32": 29,
+    "t_e7811f80d29349": 29,
+    "t_e8e8f948198ce4": 29,
+    "t_f60a55a5659427": 29
+  }
+}
