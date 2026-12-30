@@ -1,0 +1,28 @@
+tests/benchcheck/main_test.go
+  s_9d3929b39a84a0::t_f1118949a729ae 29-31,45-62
+  s_9d3929b39a84a0::t_7c778ee9ce615a 63-64
+tests/quality/pressure_benchmark_test.go
+  s_9d3929b39a84a0::t_91760ce0cc7329 1-63
+tests/benchcheck/main.go
+  s_9d3929b39a84a0::t_f1118949a729ae 1,12,21,31,36-44,62,85-97,135-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "e6343f31bab2b86607abbb85219be929c907e89b",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_91760ce0cc7329": 29,
+    "t_f1118949a729ae": 29
+  }
+}
