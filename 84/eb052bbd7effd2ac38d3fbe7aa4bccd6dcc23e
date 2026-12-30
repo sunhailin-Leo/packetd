@@ -1,0 +1,37 @@
+protocol/pool.go
+  s_9d3929b39a84a0::t_397c54e0f58da6 451-452,454-458,460-466
+protocol/role/fifo.go
+  s_9d3929b39a84a0::t_742c87f8580ce5 1-74
+protocol/role/fifo_test.go
+  s_9d3929b39a84a0::t_8e547343959ff5 1-16,18,20-22,43-45,61
+  s_9d3929b39a84a0::t_742c87f8580ce5 17,19,23-42,46-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "84eb052bbd7effd2ac38d3fbe7aa4bccd6dcc23e",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_397c54e0f58da6": 29,
+    "t_43f2918e2793c1": 29,
+    "t_4c665dc1e2a8e8": 29,
+    "t_50aa883cdaf025": 29,
+    "t_5bc40c67f6332c": 29,
+    "t_742c87f8580ce5": 29,
+    "t_8e547343959ff5": 29,
+    "t_a559fb032df511": 29,
+    "t_b315c326ab3ce2": 29,
+    "t_be14c137268295": 29,
+    "t_e374e0146968ee": 29
+  }
+}
