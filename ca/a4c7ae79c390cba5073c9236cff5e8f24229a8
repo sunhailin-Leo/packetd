@@ -1,0 +1,22 @@
+controller/portpools.go
+  s_9d3929b39a84a0::t_fcbd9ed18bef78 17,34,56-58,94,96-102
+  s_9d3929b39a84a0::t_25c867d82d82ee 18-19,33,35-39,45-48,50,54-55,60-65,67-69,71,73-74,76-78,80,85-89,91-93,103,105-109,114-116,118-119,125-126,132,134,141-142
+controller/portpools_test.go
+  s_9d3929b39a84a0::t_ee41116faa7ba0 1-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "caa4c7ae79c390cba5073c9236cff5e8f24229a8",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
