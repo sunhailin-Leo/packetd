@@ -1,0 +1,37 @@
+sniffer/libpcap/pcap_test.go
+  s_9d3929b39a84a0::t_164268f1dc0b31 119-178
+controller/controller.go
+  s_9d3929b39a84a0::t_164268f1dc0b31 188,225-226,229-231
+controller/portpools.go
+  s_9d3929b39a84a0::t_164268f1dc0b31 18-19,38,40-119,132-136,144-145,153-162,165,168-170,198-212,214-217,219-220
+controller/shutdown_test.go
+  s_9d3929b39a84a0::t_164268f1dc0b31 89
+controller/portpools_routing_test.go
+  s_9d3929b39a84a0::t_164268f1dc0b31 1-153
+sniffer/libpcap/pcap.go
+  s_9d3929b39a84a0::t_164268f1dc0b31 27,135-138,140,181,185-189,191-200,204
+cmd/static/packetd.reference.yaml
+  s_9d3929b39a84a0::t_164268f1dc0b31 45,63-64
+common/socket/socket.go
+  s_9d3929b39a84a0::t_164268f1dc0b31 236
+sniffer/config.go
+  s_9d3929b39a84a0::t_164268f1dc0b31 17-18,40,58-85,183
+controller/portpools_test.go
+  s_9d3929b39a84a0::t_164268f1dc0b31 33,39,64,78,87,89,96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "00a90c5768270b555bd3179ae826bdc017b806c3",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
