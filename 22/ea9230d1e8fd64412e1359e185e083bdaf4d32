@@ -1,0 +1,21 @@
+.github/workflows/integration.yaml
+  s_9d3929b39a84a0::t_0607da73429a9a 44-52
+docs/testing.md
+  s_9d3929b39a84a0::t_9c2c7a12298490 36-39,46-48,53-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "22ea9230d1e8fd64412e1359e185e083bdaf4d32",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
