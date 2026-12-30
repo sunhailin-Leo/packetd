@@ -1,0 +1,35 @@
+connstream/stream.go
+  s_9d3929b39a84a0::t_25c867d82d82ee 167-170
+common/socket/packet.go
+  s_9d3929b39a84a0::t_7b57a6b56f9cc3 76
+protocol/pool.go
+  s_9d3929b39a84a0::t_7b57a6b56f9cc3 156-160,163,167-168,170,185-188
+  s_9d3929b39a84a0::t_6ed0e50b0e8048 154-155,162
+  s_9d3929b39a84a0::t_25c867d82d82ee 139-140,144,161,189-190,211-215,219,222,227-228
+  s_9d3929b39a84a0::t_c7267de4c781ac 164
+common/socket/ttlcache.go
+  s_9d3929b39a84a0::t_25c867d82d82ee 59
+protocol/pool_test.go
+  s_9d3929b39a84a0::t_ee41116faa7ba0 120-164,175
+  s_9d3929b39a84a0::t_6ed0e50b0e8048 21,29,165-174
+sniffer/sniffer.go
+  s_9d3929b39a84a0::t_7b57a6b56f9cc3 137,155,170
+controller/controller.go
+  s_9d3929b39a84a0::t_38abaa455a0872 168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "157c18bb94c8b690de05596f85f51888f4d2f5e9",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
