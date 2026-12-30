@@ -1,0 +1,27 @@
+.github/workflows/ci.yaml
+  s_9d3929b39a84a0::t_40a839b5b654ce 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d405933158907c92cadb5ae918878e0d19a116dd",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_40a839b5b654ce": 32,
+    "t_63504f62efb649": 32,
+    "t_6d6da721d80e5b": 32,
+    "t_706523bfa06a3b": 32,
+    "t_e39d685490b865": 32,
+    "t_eb7e8773658126": 32
+  }
+}
