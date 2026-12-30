@@ -1,0 +1,22 @@
+docs/testing.md
+  s_9d3929b39a84a0::t_c0959c0b94e5d2 133-138,150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5178effc65b2a0488f721c11bdb4dd1a09852cbf",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c0959c0b94e5d2": 41
+  }
+}
