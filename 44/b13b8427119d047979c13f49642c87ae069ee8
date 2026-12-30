@@ -1,0 +1,29 @@
+exporter/trace_delivery.go
+  s_9d3929b39a84a0::t_182f83042f11ce 40-45
+  s_9d3929b39a84a0::t_7d059c24b94373 37-39,46-47,54,57-58,62
+docs/observability.md
+  s_9d3929b39a84a0::t_7d059c24b94373 205
+tests/integration/live_test.go
+  s_9d3929b39a84a0::t_182f83042f11ce 222-223,225,229,308,310
+  s_9d3929b39a84a0::t_7d059c24b94373 218-221,224,226-228,309
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "44b13b8427119d047979c13f49642c87ae069ee8",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_182f83042f11ce": 32,
+    "t_7d059c24b94373": 32
+  }
+}
