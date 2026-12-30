@@ -1,0 +1,28 @@
+protocol/pdns/decoder.go
+  s_9d3929b39a84a0::t_b559ed54692b55 62-64,73-75,139-141,151-153,228,264-266,268-274
+protocol/pdns/dns.go
+  s_9d3929b39a84a0::t_b559ed54692b55 19-20,36,53,64
+protocol/pdns/matcher.go
+  s_9d3929b39a84a0::t_b559ed54692b55 1-129
+protocol/pdns/matcher_test.go
+  s_9d3929b39a84a0::t_b559ed54692b55 1-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b2685b1e3d209ee52466f9e9e8b1b86428c167b7",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b559ed54692b55": 29
+  }
+}
