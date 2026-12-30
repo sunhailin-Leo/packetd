@@ -1,0 +1,35 @@
+tests/integration/replay_test.go
+  s_9d3929b39a84a0::t_8af18210e5449f 12,21,40,48-50,56,80-81,91-92,112,117-118,122-138
+  s_c4a93adc06e874::t_ff86ed131a3847 139
+tests/integration/traffic_test.go
+  s_9d3929b39a84a0::t_8af18210e5449f 77-80,82,113,119,122-126,130,136
+tests/integration/live_test.go
+  s_9d3929b39a84a0::t_8af18210e5449f 13,166,187-191,261-263,281-293,298-299,302-304,306-307,309-338,340-343
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "abb27c4b30c86a7cfccf29088757d8198542eed6",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    },
+    "s_c4a93adc06e874": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ecb4-7eac-7ae0-971b-58f841ddcbd6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8af18210e5449f": 29
+  }
+}
