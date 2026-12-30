@@ -1,0 +1,46 @@
+server/server.go
+  s_9d3929b39a84a0::t_185ce9204e3539 29-34,38-41,56-60,63-65
+controller/server.go
+  s_9d3929b39a84a0::t_185ce9204e3539 18,52-57
+cmd/static/packetd.reference.yaml
+  s_9d3929b39a84a0::t_c57fd4e1ca971a 96-101,337
+exporter/sinker/metrics/delivery_test.go
+  s_9d3929b39a84a0::t_d08f4480fe3278 1-136
+exporter/sinker/traces/retry_test.go
+  s_9d3929b39a84a0::t_ad4b263f7305f2 31,53
+exporter/sinker/traces/sinker.go
+  s_9d3929b39a84a0::t_ad4b263f7305f2 31,104,148
+exporter/sinker/internal/httpretry/backoff.go
+  s_9d3929b39a84a0::t_ad4b263f7305f2 1-54
+docs/observability.md
+  s_9d3929b39a84a0::t_c57fd4e1ca971a 61-64
+exporter/sinker/metrics/sinker.go
+  s_9d3929b39a84a0::t_ad4b263f7305f2 20,23-24,28-29,33,36-40,60,94-122,124,126-130,132,134-136,140-147,149-153,155-158
+server/snapshot_test.go
+  s_9d3929b39a84a0::t_a21914a9ff7460 1-120
+server/snapshot.go
+  s_9d3929b39a84a0::t_185ce9204e3539 1-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "4e11bcaa6b0ed5e5b449a619cefff81062ff9653",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_185ce9204e3539": 38,
+    "t_a21914a9ff7460": 38,
+    "t_ad4b263f7305f2": 38,
+    "t_c57fd4e1ca971a": 38,
+    "t_d08f4480fe3278": 38
+  }
+}
