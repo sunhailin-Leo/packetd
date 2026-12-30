@@ -1,0 +1,46 @@
+tests/integration/output_pressure_test.go
+  s_9d3929b39a84a0::t_af1bcb7c49d74a 49,54-55,70,73,76,80,83,87-89,94,99,102,106,116-118,123,131,135,137-138,140-403
+  s_9d3929b39a84a0::t_c217455bfa5412 1-48,50-53,56-69,71-72,74-75,77-79,81-82,84-86,90-93,95-98,100-101,103-105,107-115,119-122,124-130,132-134,136,139
+docs/testing.md
+  s_9d3929b39a84a0::t_eeed54d77565fa 93-104
+  s_9d3929b39a84a0::t_0e040a987a52f5 20-21
+.github/workflows/benchmark.yaml
+  s_9d3929b39a84a0::t_fdfa465ada4168 67,70-71,74
+.github/workflows/integration.yaml
+  s_9d3929b39a84a0::t_f4fd798aa4943c 44-51
+.github/workflows/robustness.yaml
+  s_9d3929b39a84a0::t_57e3bb2810b107 44,48-59
+Makefile
+  s_9d3929b39a84a0::t_ca23ab52edfd30 59,62,84,98-100
+controller/output_benchmark_test.go
+  s_9d3929b39a84a0::t_853cb5d1ff58f3 1-151
+controller/trace_work_benchmark_test.go
+  s_9d3929b39a84a0::t_e43160005596d6 1-53
+exporter/independent_close_test.go
+  s_9d3929b39a84a0::t_c0420e29fef09b 1-75
+tests/integration/pressure_test.go
+  s_9d3929b39a84a0::t_7184b15616c2bb 84,96-122,130,136,157-159,202,207-214,228,239
+tests/integration/replay_test.go
+  s_9d3929b39a84a0::t_b3e61d87d43a31 28-32,48-50,146-158
+tests/pressure.py
+  s_9d3929b39a84a0::t_36b7c187faad43 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7036dff9a1f40a2e021d8d1b191effb82b7d504b",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_eeed54d77565fa": 38
+  }
+}
