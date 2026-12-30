@@ -1,0 +1,37 @@
+controller/lifecycle_test.go
+  s_9d3929b39a84a0::t_52613892ad1f04 1-80,82-95,97-134
+  s_9d3929b39a84a0::t_bbe6916120a05a 81,96
+cmd/agent.go
+  s_9d3929b39a84a0::t_614901a16c3fc5 19,42,45-47,56,60
+controller/controller.go
+  s_9d3929b39a84a0::t_614901a16c3fc5 254-255,261,268-286,382-384
+controller/trace_shutdown_test.go
+  s_9d3929b39a84a0::t_7e15e0a1d8370b 120-131
+internal/pubsub/pubsub.go
+  s_9d3929b39a84a0::t_614901a16c3fc5 33-35,66-70,74
+cmd/watch.go
+  s_9d3929b39a84a0::t_614901a16c3fc5 21,167,170-171,177
+controller/server.go
+  s_9d3929b39a84a0::t_614901a16c3fc5 17,62,68,91-94,99,104-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "11b22476fbd38688d10ca68a22fb22c844281650",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_52613892ad1f04": 29,
+    "t_614901a16c3fc5": 29,
+    "t_bbe6916120a05a": 29
+  }
+}
