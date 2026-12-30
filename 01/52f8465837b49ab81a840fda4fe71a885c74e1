@@ -1,0 +1,30 @@
+protocol/pdns/decoder_test.go
+  s_9d3929b39a84a0::t_95b4f1571d3d71 21,29-30,35-38,50,68,86,104,559,566-567
+protocol/phttp2/fragment_test.go
+  s_9d3929b39a84a0::t_95b4f1571d3d71 180-182
+protocol/pdns/datagram_length_test.go
+  s_9d3929b39a84a0::t_95b4f1571d3d71 45-46
+controller/portpools_test.go
+  s_9d3929b39a84a0::t_95b4f1571d3d71 90
+protocol/pool_test.go
+  s_9d3929b39a84a0::t_95b4f1571d3d71 169,173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "0152f8465837b49ab81a840fda4fe71a885c74e1",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_95b4f1571d3d71": 27
+  }
+}
