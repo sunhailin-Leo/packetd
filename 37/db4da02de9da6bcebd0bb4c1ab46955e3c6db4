@@ -1,0 +1,45 @@
+common/socket/packet.go
+  s_9d3929b39a84a0::t_e3d761d73f7059 43-48
+protocol/pamqp/amqp.go
+  s_9d3929b39a84a0::t_15ef5ae6dd6e7a 129
+protocol/pdns/dns.go
+  s_9d3929b39a84a0::t_f9b27b9d6a8e74 98
+protocol/pgrpc/grpc.go
+  s_9d3929b39a84a0::t_7dfec53000fdef 172
+protocol/phttp/http.go
+  s_9d3929b39a84a0::t_2fc79905fa18cd 109
+protocol/phttp2/http2.go
+  s_9d3929b39a84a0::t_b84c8652575e75 112
+protocol/pkafka/kafka.go
+  s_9d3929b39a84a0::t_99ecef6d57dbee 98
+protocol/pmongodb/mongodb.go
+  s_9d3929b39a84a0::t_a19f6e86b98003 107
+protocol/pmysql/mysql.go
+  s_9d3929b39a84a0::t_8b8631e7a158cf 93
+protocol/ppostgresql/postgresql.go
+  s_9d3929b39a84a0::t_ec88d0fb733659 92
+protocol/predis/redis.go
+  s_9d3929b39a84a0::t_d277d642bc9856 122
+tests/quality/stream_end_test.go
+  s_9d3929b39a84a0::t_67adc703cc7fd3 54-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "37db4da02de9da6bcebd0bb4c1ab46955e3c6db4",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_164268f1dc0b31": 29,
+    "t_e3d761d73f7059": 29
+  }
+}
