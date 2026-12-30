@@ -1,0 +1,26 @@
+docs/observability.md
+  s_9d3929b39a84a0::t_bbe7f1c0919166 50,98-100,223
+docs/roundtrips/grpc.json
+  s_9d3929b39a84a0::t_bbe7f1c0919166 33,35-37,46
+docs/testing.md
+  s_9d3929b39a84a0::t_bbe7f1c0919166 3-4,11-12,19,37,44-47,52-53,59,61,63-65,72,78-81,97,102-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f0be54df0dbcb8bad9deadd102644dbcf838dcc3",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_bbe7f1c0919166": 29
+  }
+}
