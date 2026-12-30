@@ -1,0 +1,51 @@
+cmd/static/packetd.reference.yaml
+  s_9d3929b39a84a0::t_bbd20c79920699 309-315
+docs/observability.md
+  s_9d3929b39a84a0::t_bc3ead1d916d23 205-212,221-224,226
+exporter/exporter.go
+  s_9d3929b39a84a0::t_bbd20c79920699 41,43,95-96,104,135,137-143,182-185,223,230-231
+tests/integration/pressure_test.go
+  s_9d3929b39a84a0::t_bc3ead1d916d23 125,152-154,163-166,168-174,182-188,197-199,204,208,211
+  s_9d3929b39a84a0::t_8118489f49f39a 1-97,102-124,126-151,155-162,167,175-181,189-196,200-203,205-207,209-210,212-225
+  s_9d3929b39a84a0::t_a5a9867c271166 98-101
+internal/tracestroage/storage.go
+  s_9d3929b39a84a0::t_bbd20c79920699 26-33,42-46,50-57,60-67,73-76,80-88,92,94
+exporter/trace_delivery_test.go
+  s_9d3929b39a84a0::t_bbd20c79920699 86,106
+  s_9d3929b39a84a0::t_b20ccff3b5682e 20-21,109-231
+internal/tracestroage/storage_test.go
+  s_9d3929b39a84a0::t_b20ccff3b5682e 74-114
+exporter/config.go
+  s_9d3929b39a84a0::t_bbd20c79920699 22-26,35-43,55-64
+  s_9d3929b39a84a0::t_3b7fd7f996a010 65
+exporter/trace_delivery.go
+  s_9d3929b39a84a0::t_bbd20c79920699 20,26,49-61,64-83,96
+.github/workflows/robustness.yaml
+  s_9d3929b39a84a0::t_bc3ead1d916d23 43-47
+Makefile
+  s_9d3929b39a84a0::t_21c247a8137f14 61,82-84
+docs/testing.md
+  s_9d3929b39a84a0::t_81f1b175ac2045 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a388f58835a5e6454eab7c0d06cd82a58b6d7968",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8118489f49f39a": 35,
+    "t_b20ccff3b5682e": 35,
+    "t_bbd20c79920699": 35,
+    "t_bc3ead1d916d23": 35
+  }
+}
