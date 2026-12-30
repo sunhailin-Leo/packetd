@@ -1,0 +1,37 @@
+Makefile
+  s_9d3929b39a84a0::t_1053888b1954a5 62,78-79
+  s_9d3929b39a84a0::t_2f472ae554e6cb 121
+  s_9d3929b39a84a0::t_cbb7e3d4e8d941 80
+tests/integration/shutdown_signals_test.go
+  s_9d3929b39a84a0::t_c5e71bcf2f45e6 54,165
+  s_9d3929b39a84a0::t_34ad7b04791404 1-53,55-94,98,107,111,149,161,167-168,174
+  s_9d3929b39a84a0::t_fe64ea688b3187 95-97,99-106,108-110,112-148,150-160,162-164,166,169-173
+docs/testing.md
+  s_9d3929b39a84a0::t_2f472ae554e6cb 11
+  s_9d3929b39a84a0::t_1053888b1954a5 16,31
+  s_9d3929b39a84a0::t_5eac3d94ec2aa0 32,127-128
+tests/integration/shutdown_test.go
+  s_9d3929b39a84a0::t_34ad7b04791404 6-43,45,47-201,209
+  s_9d3929b39a84a0::t_c5e71bcf2f45e6 44,46
+  s_9d3929b39a84a0::t_1f17c37f969918 1-5,202-208,210-211
+.github/workflows/integration.yaml
+  s_9d3929b39a84a0::t_1053888b1954a5 26-34,60
+.github/workflows/compatibility.yaml
+  s_9d3929b39a84a0::t_e222842ea611b4 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "2a4f32db42c34f3dbf450b49984248f199374736",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
