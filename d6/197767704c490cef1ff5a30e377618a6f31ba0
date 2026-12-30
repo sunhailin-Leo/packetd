@@ -1,0 +1,31 @@
+controller/controller.go
+  s_9d3929b39a84a0::t_fcbd9ed18bef78 21,34,57-60,86,101-115,120,158-165,169-170,172,175-176,179,183,232-246,355-357,361-369
+  s_9d3929b39a84a0::t_ef9ae42d96044d 18,370-371
+controller/shutdown_test.go
+  s_9d3929b39a84a0::t_ae5d6f7069365a 1-76,78-89,91-95,98-108,111-114
+  s_9d3929b39a84a0::t_e7b670c6dab0c7 77,90
+  s_9d3929b39a84a0::t_fcbd9ed18bef78 96,109-110
+  s_9d3929b39a84a0::t_a9b98831f80514 97
+exporter/exporter.go
+  s_9d3929b39a84a0::t_fcbd9ed18bef78 97
+internal/tracestroage/storage.go
+  s_9d3929b39a84a0::t_fcbd9ed18bef78 80-83
+server/server.go
+  s_9d3929b39a84a0::t_c1e8f9601f3047 78-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d6197767704c490cef1ff5a30e377618a6f31ba0",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
