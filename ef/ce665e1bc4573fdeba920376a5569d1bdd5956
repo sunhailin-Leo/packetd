@@ -1,0 +1,38 @@
+docs/observability.md
+  s_9d3929b39a84a0::t_1053888b1954a5 81,88-106
+  s_9d3929b39a84a0::t_8f742f3ccf7efd 107
+main.go
+  s_9d3929b39a84a0::t_431eabf339ff92 16-20,23-25
+cmd/shutdown_test.go
+  s_9d3929b39a84a0::t_30234fd511602f 1-32,39-73
+  s_9d3929b39a84a0::t_16bf1d198cb323 33-38
+cmd/shutdown.go
+  s_9d3929b39a84a0::t_431eabf339ff92 21-120,126
+  s_9d3929b39a84a0::t_b0cc9f42227c0c 1-20,121-125,127-128
+cmd/static/packetd.reference.yaml
+  s_9d3929b39a84a0::t_1053888b1954a5 4-7
+cmd/watch_test.go
+  s_9d3929b39a84a0::t_1053888b1954a5 53-56
+cmd/agent.go
+  s_9d3929b39a84a0::t_0c7fc5c81763d6 38-39,42-44,46-53,55,57-59,61-66,68-70,72,74
+cmd/watch.go
+  s_9d3929b39a84a0::t_c4d3e76a401380 23,33-40,84,143-150,173-174,182
+internal/sigs/sigs.go
+  s_9d3929b39a84a0::t_1324ffc1f19ac1 24-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "efce665e1bc4573fdeba920376a5569d1bdd5956",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
