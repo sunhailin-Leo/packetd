@@ -1,0 +1,53 @@
+tests/image-policy.jq
+  s_9d3929b39a84a0::t_56284eafc47ddd 1-12
+tests/go-scan.sh
+  s_9d3929b39a84a0::t_e3b364ad585c71 1-28
+tests/release.py
+  s_9d3929b39a84a0::t_56284eafc47ddd 1-53
+tests/scan-image.sh
+  s_9d3929b39a84a0::t_56284eafc47ddd 1-16
+tests/vulndb.py
+  s_9d3929b39a84a0::t_e3b364ad585c71 1-61
+tests/verify-release.sh
+  s_9d3929b39a84a0::t_56284eafc47ddd 1-31
+tests/install-ci-tool.sh
+  s_9d3929b39a84a0::t_56284eafc47ddd 1-19
+.github/actions/check-image/action.yaml
+  s_9d3929b39a84a0::t_a823d59ea20a51 1-21
+.github/workflows/compatibility.yaml
+  s_9d3929b39a84a0::t_4bb988897129dd 4-5,20,50
+.github/workflows/release.yaml
+  s_9d3929b39a84a0::t_ac4f4b344b2340 50,60-61,63-74
+.github/workflows/security.yaml
+  s_9d3929b39a84a0::t_038850b44a5eb0 9
+Makefile
+  s_9d3929b39a84a0::t_eed96a62b4e6cb 98
+docs/testing.md
+  s_9d3929b39a84a0::t_d8267fcadd7ce3 100,113-120
+tests/advisories-test.sh
+  s_9d3929b39a84a0::t_a764dbcce88c0a 6-24,41-45,55,65
+tests/advisories.sh
+  s_9d3929b39a84a0::t_becdc35f8fa9fa 11,18
+tests/security_test.py
+  s_9d3929b39a84a0::t_bcef01d1316d35 1-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "e197969880da05cc76b1213a27dd3f059d85cea2",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_56284eafc47ddd": 35,
+    "t_e3b364ad585c71": 35
+  }
+}
