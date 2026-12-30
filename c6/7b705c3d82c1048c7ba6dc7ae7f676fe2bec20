@@ -1,0 +1,25 @@
+protocol/phttp2/recovery_test.go
+  s_9d3929b39a84a0::t_e7ba38ac53a12e 72-84
+protocol/phttp2/frame.go
+  s_9d3929b39a84a0::t_b985f345fa7080 73-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c67b705c3d82c1048c7ba6dc7ae7f676fe2bec20",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b985f345fa7080": 24,
+    "t_e7ba38ac53a12e": 24
+  }
+}
