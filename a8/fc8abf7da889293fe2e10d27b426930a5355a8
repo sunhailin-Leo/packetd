@@ -1,0 +1,23 @@
+protocol/predis/decoder.go
+  s_9d3929b39a84a0::t_6b2399da21b56e 18-19,30,33-35,41-42,44-51,53-60,64,67,69,72-94,97-98,103-105,107-108,114-117,124-129,131-133,135-136,138-139,141,143,145-149,151,153-154,156-164,167-170,172-173,175-178,180-183,185-187,189-197,200,202-203,206-214,216-218,220-221,223-227,229,232-246,248
+protocol/predis/redis.go
+  s_9d3929b39a84a0::t_8176744754ccf9 32
+protocol/predis/stream_test.go
+  s_9d3929b39a84a0::t_b5af9b5bb8b3d1 1-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a8fc8abf7da889293fe2e10d27b426930a5355a8",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  }
+}
