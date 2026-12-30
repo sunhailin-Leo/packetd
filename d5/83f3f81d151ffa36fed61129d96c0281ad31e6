@@ -1,0 +1,60 @@
+internal/tracestroage/storage.go
+  s_9d3929b39a84a0::t_38a91ffc203b7b 35-40,50,74,95,97,100-101,103-105,108,132,137,171,182-189,203-211,219,227,231
+  s_9d3929b39a84a0::t_17194b28b953ec 106-107
+internal/tracestroage/reservation_test.go
+  s_9d3929b39a84a0::t_0ba140c309bfbe 111-148
+docs/testing.md
+  s_9d3929b39a84a0::t_38a91ffc203b7b 103
+controller/lifecycle_test.go
+  s_9d3929b39a84a0::t_53c975d1f261c9 123
+controller/trace_work_benchmark_test.go
+  s_9d3929b39a84a0::t_38a91ffc203b7b 43-55
+common/record.go
+  s_9d3929b39a84a0::t_38a91ffc203b7b 36-37
+.github/workflows/benchmark.yaml
+  s_9d3929b39a84a0::t_38a91ffc203b7b 71
+pipeline/pipeline.go
+  s_9d3929b39a84a0::t_53c975d1f261c9 30-36,39-40,42-43,46,50-60,63-66,69-72,75-82,84,86-89
+internal/pubsub/pubsub.go
+  s_9d3929b39a84a0::t_53c975d1f261c9 123,137,158
+  s_9d3929b39a84a0::t_38a91ffc203b7b 112-113
+controller/local_output_test.go
+  s_9d3929b39a84a0::t_0ba140c309bfbe 102-113
+controller/controller.go
+  s_9d3929b39a84a0::t_53c975d1f261c9 376-377,380
+  s_9d3929b39a84a0::t_3a882646dbef4e 387-397,400-403,405-407,411
+pipeline/trace_test.go
+  s_9d3929b39a84a0::t_38a91ffc203b7b 47-49,63,73
+  s_9d3929b39a84a0::t_53c975d1f261c9 71-72
+cmd/watch_test.go
+  s_9d3929b39a84a0::t_4aaee2f5e150f9 22,24,26,49-72
+common/socket/packet.go
+  s_9d3929b39a84a0::t_ee5f8d80fc9ec0 49-57,62-71
+common/socket/packet_test.go
+  s_9d3929b39a84a0::t_917341f8280da2 1-45
+exporter/sinker/roundtrips/sinker.go
+  s_9d3929b39a84a0::t_218f9800c9b27f 81,85
+internal/json/json.go
+  s_9d3929b39a84a0::t_ff18e34199c090 17-18,26-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d583f3f81d151ffa36fed61129d96c0281ad31e6",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ba140c309bfbe": 38,
+    "t_38a91ffc203b7b": 38,
+    "t_53c975d1f261c9": 38
+  }
+}
