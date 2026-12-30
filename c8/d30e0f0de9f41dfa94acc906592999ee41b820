@@ -1,0 +1,52 @@
+tests/integration/golden.json
+  s_9d3929b39a84a0::t_d90e9da8bd1158 4
+protocol/phttp2/stream_test.go
+  s_9d3929b39a84a0::t_5bc40c67f6332c 504-505,533
+  s_9d3929b39a84a0::t_43f2918e2793c1 534
+tests/integration/traffic_test.go
+  s_9d3929b39a84a0::t_d90e9da8bd1158 55-56
+protocol/pgrpc/grpc.go
+  s_9d3929b39a84a0::t_be14c137268295 19,99,112,116-141
+  s_9d3929b39a84a0::t_5bc40c67f6332c 94-98,100-102,107-111,113-115
+protocol/phttp2/fragment_test.go
+  s_9d3929b39a84a0::t_43f2918e2793c1 139
+processor/roundtripstometrics/grpc.go
+  s_9d3929b39a84a0::t_be14c137268295 17-18,50
+processor/roundtripstotraces/grpc.go
+  s_9d3929b39a84a0::t_be14c137268295 17,62-68
+protocol/phttp2/streamheader.go
+  s_9d3929b39a84a0::t_be14c137268295 30-43
+tests/integration/live_test.go
+  s_9d3929b39a84a0::t_d90e9da8bd1158 19,137-138,234-238,289-290
+  s_9d3929b39a84a0::t_3d421274a9fb70 291
+protocol/phttp2/stream.go
+  s_9d3929b39a84a0::t_be14c137268295 81,85
+protocol/pgrpc/grpc_test.go
+  s_9d3929b39a84a0::t_5bc40c67f6332c 86,88,90-104,106
+  s_9d3929b39a84a0::t_b315c326ab3ce2 75
+  s_9d3929b39a84a0::t_43f2918e2793c1 76,84-85,87,89,105,107
+  s_9d3929b39a84a0::t_4b85f3b232cfaf 108
+tests/quality/stream_end_test.go
+  s_9d3929b39a84a0::t_7e15e0a1d8370b 47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c8d30e0f0de9f41dfa94acc906592999ee41b820",
+  "prompts": {},
+  "sessions": {
+    "s_9d3929b39a84a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c156-624e-70f0-adf6-0790436a1312",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "凡境 <sunhailin.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7e15e0a1d8370b": 29,
+    "t_8507cf3f8975ef": 29,
+    "t_d90e9da8bd1158": 29
+  }
+}
